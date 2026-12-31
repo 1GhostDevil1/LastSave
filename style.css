@@ -1,0 +1,6 @@
+@import "tailwindcss";
+button:enabled {cursor:pointer}
+:focus-visible {outline:2px solid #c8f542; outline-offset:3px}
+@media (prefers-reduced-motion:reduce) {
+  * {transition:none!important; animation:none!important}
+}
